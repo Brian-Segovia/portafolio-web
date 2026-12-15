@@ -1,0 +1,20 @@
+
+# Dependencias
+node_modules/
+
+# Archivos de entorno
+.env
+.env.local
+.env.*.local
+
+# Archivos de Windows
+Thumbs.db
+Desktop.ini
+
+# Archivos de Visual Studio Code
+.vscode/
+
+# Archivos temporales
+*.log
+npm-debug.log*
+.DS_Store
