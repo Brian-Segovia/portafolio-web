@@ -3,10 +3,10 @@
 @use "bootstrap/scss/bootstrap";
 
 // Bootstrap Icons
+// Bootstrap Icons
 @use "bootstrap-icons/font/bootstrap-icons" with (
-    $bootstrap-icons-font-dir: "../../node_modules/bootstrap-icons/font/fonts"
+    $bootstrap-icons-font-dir: "../fonts"
 );
-
 // Variables personalizadas
 $color-primary: #0d6efd;
 $color-dark: #111827;
